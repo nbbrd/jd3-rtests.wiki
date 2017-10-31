@@ -27,7 +27,7 @@ The standard "BSM" model is estimated using jd3_sts(y, seasonal="Dummy")
 
 ### Methods
 
-The following generic functions can be called on jd3_arima outputs
+The following generic functions can be called on jd3_sts outputs
 
 |Methods|Description|
 |-|-|
