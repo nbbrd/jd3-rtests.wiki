@@ -18,8 +18,6 @@ jd3_fractionalAirlineDecomposition<-function(y, period, adjust)
 
 ### Methods
 
-### Methods
-
 The following generic functions can be called on jd3_fractionalAirlineDecomposition outputs
 
 |Methods|Description|
