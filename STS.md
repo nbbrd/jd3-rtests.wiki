@@ -33,7 +33,6 @@ The following generic functions can be called on jd3_arima outputs
 |-|-|
 | dictionary | details that can be retrieved by the different output routines |
 | show | a few details on the estimated model |
-| coef | the coefficients of the ARIMA model (R-convention)|
 | logLik | Maximum of the likelihood |  
 | result | time series or vector results |
 | saDecomposition | y,sa,trend,seas,irregular |
