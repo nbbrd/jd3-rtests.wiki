@@ -30,11 +30,11 @@ The following generic functions can be called on jd3_arima outputs
 
 |Methods|Description|
 |-|-|
-| dictionary | details that can be retrieved by the different output routines |
+| dictionary | details that can be retrieved by the result routine |
 | show | a few details on the estimated model |
 | coef | the coefficients of the ARIMA model (R-convention)|
 | logLik | Maximum of the likelihood |  
-| result | time series or vector results |
+| result |  |
 | predict | forecasts / backcasts of the ARIMA model; several implementations |
 ### Bibliography
 
