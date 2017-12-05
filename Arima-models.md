@@ -35,6 +35,7 @@ The following generic functions can be called on jd3_arima outputs
 | coef | the coefficients of the ARIMA model (R-convention)|
 | logLik | Maximum of the likelihood |  
 | result | time series or vector results |
+| predict | forecasts / backcasts of the ARIMA model; several implementations |
 ### Bibliography
 
 Gomez-Maravall (1994): "Estimation, Prediction, and Interpolation for Nonstationary Series With the Kalman Filter", Journal of the American Statistical Association, vol. 89, n° 426, 611-624.
