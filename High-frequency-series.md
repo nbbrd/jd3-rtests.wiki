@@ -38,8 +38,22 @@ The decomposition of the fractional airline model follows exactly the same princ
 For stability concerns, the components are now estimated by the Kalman smoother. More exactly, the filtering is processed by means of the Chandrasekhar recursions and the smoothing uses the disturbance smoother of Koopman. In that way, we are able to deal with very large state arrays (# > 365 for daily series) and very long series (> 10.000 observations).
 Though the model could in theory deal directly with several periodicities, the current algorithm (more specifically the disturbance smoother) can become in such cases unstable. So, considering that the different periodic components don't usually interact too much, we prefer removing the different period components one by one.
 
-The modification of the airline model to deal with non-integer periods seems to provide a good approximation. See for instance the likelihood of a weekly series (US-Claims) in function of the period.
+The modification of the airline model to deal with non-integer periods seems to provide a good approximation. See for instance the likelihood of a weekly series (US-Claims) in function of the period. The observed maximum (52.1782) is indeed near the theoretical one (52.1786 = 365.25/7). Rather similar results can be observed on other series when seasonality is significant (-> test ?)
+
+
 ![Likelihood in function of the period](./images/week.png)
 
+```` R
+usclaims<-read.table("./Data/usclaims.txt")
 
-   
+m<-jd3_fractionalAirlineDecomposition(log(usclaims[,1]), 365.25/7)
+show(m)
+fsa<-saDecomposition(m)
+# retrieves the seasonal factor
+plot(exp(result(m, "s")), type='l')
+````
+
+### X11 
+
+The different steps of the standard X11 decomposition can be applied in a straightforward way to any integer periodicity. The only restriction concerns the automatic choice of the filters, which should be adapted. For non integer periodicities, we apply the "seasonal" filters to the sequence y(t-period x n)…y(t)…y(t+period x n), where y(k) is a weighted average of y((int) k), y(1+ (int)k) for non-integer values. Such an approach suppose that the periodic component is smooth enough (which usually means that outliers / calendar effects have been removed [TO DO] ).
+
