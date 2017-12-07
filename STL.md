@@ -17,7 +17,8 @@ jd3_stl<-function(y, period, multiplicative, swindow, robust)
 | y | series being decomposed|  | The series can contain missing values (NaN) |
 | period | Periodicity of the series | | |
 | multiplicative| multiplicative/additive decomposition| default: multiplicative| |
-| swindow | length of the seasonal window (the trend window is derived from the period)| 7 |  |
+| swindow | length of the seasonal window| 7 |  |
+| twindow | length of the trend window | 0 | By default (=0) the trend window is derived from the period (first odd number greater than the period |
 | robust | robust iteration (includes outliers detection and multiples iterations) | TRUE| |
 
 ### Methods
