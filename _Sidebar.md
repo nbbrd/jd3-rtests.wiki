@@ -1,5 +1,5 @@
 + Methods
-  + [Seasonal adjustment of high-frequency series](High-frequency series)
+  + [Seasonal adjustment of high-frequency series](High-frequency-series)
 + Analysis tools
   + [Residual seasonality and trading days tests](Residual-seasonality-and-trading-days-tests)
 + Algorithms
