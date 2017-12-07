@@ -4,9 +4,9 @@
 
 The current R files contains several routines to deal with the decomposition of "any frequency" series.
 
-* The fractional airline model provides the canonical decomposition of airline models with any periodicity; when the periodicity is non integer, the model is approximated using Taylor expansions. 
-* X11 has been adapted for non-standard frequencies; a modification rather similar to the "fractional airline" model has been integrated to deal with non-integer periodicities.
-* STL includes modifications to deal with missing values and with multiplicative decomposition.
+* The [fractional airline model](Fractional-airline-decomposition) provides the canonical decomposition of airline models with any periodicity; when the periodicity is non integer, the model is approximated using Taylor expansions. 
+* [X11](X11) has been adapted for non-standard frequencies; a modification rather similar to the "fractional airline" model has been integrated to deal with non-integer periodicities.
+* [STL](STL) includes modifications to deal with missing values and with multiplicative decomposition.
 
 When the series contains several periodicities, the current approach consists in calling successively the routine to remove the periodic components one by one (starting with the shorter periods).
 For example, for daily series, the user should remove the weekly frequency and then the yearly frequency (provided there are enough years in the observations). See below for an example
