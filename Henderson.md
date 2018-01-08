@@ -1,0 +1,1 @@
+## Henderson filter (X11-like)
