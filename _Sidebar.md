@@ -11,4 +11,8 @@
     + [Fractional airline decomposition](Fractional-airline-decomposition)
     + [STL](STL)
     + [X11](X11)
+  + Filters
+    + [Henderson](Henderson)
+    + [Loess (STL)](Loess)     
+    + [Local polynomials](Local-polynomials)
 
