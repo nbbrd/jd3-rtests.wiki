@@ -8,7 +8,9 @@ The residual trading days test is a F Test computed on the coefficients of full 
 ### Usage
 
 jd3_seasonality_FTest<-function(series, period, ar, nyears)
+
 jd3_seasonality_QSTest<-function(series, period, nyears)
+
 jd3_td_FTest<-function(series, ar, nyears)
 
 ### Arguments
